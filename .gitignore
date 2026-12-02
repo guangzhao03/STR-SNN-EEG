@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.log
+*.pth
+*.pt
+*.ckpt
+*.mat
+*.dat
+*.npz
+data/
+results/
+checkpoints/
+checkpoints_*/
+figures/
